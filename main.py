@@ -12,4 +12,4 @@ age=st.number_input("Enter your age :")
 
 #display a message when button is clicked
 if st.button("Sumbit"):
-    st.write("Hello, {name}!Welcome broski")
+    st.write("Hello,{name},!Welcome broski")
